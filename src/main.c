@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+/* Using two dimensional array */
 int main(void)
 {
 	int number_list[2][3] = {
