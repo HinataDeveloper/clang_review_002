@@ -1,0 +1,19 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=gnu23",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-fsanitize=address,undefined",
+      "-o",
+      "bin/main",
+      "src/main.c"
+    ],
+    "directory": "/home/hinata/WorkSpace/github/clang_review_002",
+    "file": "/home/hinata/WorkSpace/github/clang_review_002/src/main.c",
+    "output": "/home/hinata/WorkSpace/github/clang_review_002/bin/main"
+  }
+]
